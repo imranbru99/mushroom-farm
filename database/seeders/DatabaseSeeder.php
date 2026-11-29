@@ -249,5 +249,7 @@ Staff: packing and pickup records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
